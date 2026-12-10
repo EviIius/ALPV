@@ -1,0 +1,31 @@
+DATA PLANE TRACKER - RESTRUCTURE OF DEPENDENCIES INTO OWNED TASKS
+
+WHAT'S WRONG TODAY
+For each data set, the tracker shows "DataHub" in a Dependency column. That doesn't tell anyone what has to be done, who has to do it, or when it's due. It also leaves us on the hook for status on work we don't control.
+
+THE CHANGE
+1. Remove the Dependency column.
+2. List every data plane task for each data set as its own row in the tracker, including work Technology has to deliver.
+   - Don't write "Dependency: DataHub."
+   - Write the work as a task, for example: "Technology to deliver DataHub [specific capability/component]."
+3. Make Technology the owner of every task they have to deliver.
+4. List all the DataHub tasks individually. Don't roll them up into one line.
+5. Each Technology-owned task needs:
+   - Task description
+   - Owner (Technology, with the named lead where known)
+   - Target delivery date (set by Technology)
+   - Status (On Track / Off Track)
+
+NEXT STEPS
+1. Work with Yashika and team to:
+   - Confirm the full list of Technology/DataHub tasks for each data set
+   - Get committed delivery dates for each task
+2. Work back from Technology's committed dates to set our overall delivery date for each data set.
+3. Track Technology's tasks as On Track / Off Track against their own committed dates, so status belongs to the team doing the work and not to us.
+
+PROPOSED TRACKER COLUMNS
+Data Set | Task | Owner | Owner Contact | Target Date | Status (On Track / Off Track) | Notes
+
+EXAMPLE ROWS
+Data Set A | Technology to deliver DataHub ingestion for Data Set A | Technology | Yashika / TBD | TBD (from Technology) | TBD | Our downstream date depends on this
+Data Set A | [Our team's task that follows the DataHub delivery] | Our team | Jake | Derived from Technology date | TBD |
